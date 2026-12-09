@@ -41,7 +41,7 @@ From source, on a local kind control plane: `make run` (the `crossplane` CLI v2.
 
 ## Contributing
 
-[CONTRIBUTING.md](CONTRIBUTING.md); for agents, [AGENTS.md](AGENTS.md). Decisions and plans live in [`development-docs/`](development-docs/README.md).
+[CONTRIBUTING.md](CONTRIBUTING.md); for agents, [AGENTS.md](AGENTS.md). The purpose is in [`development-docs/concept.md`](development-docs/concept.md); decisions and plans in [`development-docs/`](development-docs/README.md).
 
 ## License
 

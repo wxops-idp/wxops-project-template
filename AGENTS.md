@@ -3,6 +3,9 @@
 MyProject is a Crossplane Project (`crossplane-project.yaml`), built with the `crossplane` CLI v2.5.0 for Crossplane v2.5.0. Read
 [CONTRIBUTING.md](CONTRIBUTING.md) before changing anything.
 
+**Start with [`development-docs/concept.md`](development-docs/concept.md)**: the project's purpose, scope and open questions. If it still says "Status:
+not written yet", ask the user to write it, or to talk it through with you, before proposing any work.
+
 Commands: `make test`, `make build` (also regenerates `schemas/`), `make run` / `make stop`, `make e2e`, `make docs-serve`. `make help` lists the rest.
 
 Rules:

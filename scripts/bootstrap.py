@@ -129,6 +129,7 @@ def main():
     print(f"\nBootstrapped {args.name}: API group {args.group}, package {package}, languages {', '.join(languages)}, docs {url}{baseurl}/")
     print(f"  placeholders replaced in {len(changed)} files; README.md written; scripts/ removed")
     print("Next: make build (then commit schemas/), make run && make e2e, and push. See CONTRIBUTING.md.")
+    print("Then write development-docs/concept.md — the project's purpose — before the first ADR or kind; AGENTS.md asks agents to read it first.")
 
 
 if __name__ == "__main__":

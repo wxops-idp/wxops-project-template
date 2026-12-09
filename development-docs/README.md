@@ -2,8 +2,9 @@
 
 For contributors and agents building MyProject. Not published; user documentation lives in `docs/`.
 
-| Folder | Holds | When |
+| File or folder | Holds | When |
 |---|---|---|
+| [`concept.md`](concept.md) | the purpose: the gap, the idea, its scope, close tools, open questions | first, before any ADR or RFC |
 | [`adr/`](adr/README.md) | one decision per file: what and why | a decision that changes how MyProject is built or behaves |
 | [`rfc/`](rfc/README.md) | one proposal per file: the plan before the code | work that spans more than one pull request |
 
