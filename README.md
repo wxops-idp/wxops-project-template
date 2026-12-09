@@ -16,9 +16,11 @@ end-to-end tests on kind, signed releases, a documentation site, and the guides 
 ## Start a project
 
 1. **Copy the template**: **Use this template** on GitHub (mark this repository as a template under Settings → General), or copy the files.
-2. **Bootstrap it**, once, from the repository root (Python 3; the logo and social card need `pip install pillow`):
+2. **Bootstrap it**, once, from the repository root. Install [Pillow](https://pypi.org/project/pillow/) first: it draws the logo, favicons and
+   social card, and the bootstrap stops, changing nothing, until it is there.
 
    ```bash
+   python3 -m pip install pillow     # or your system's package, e.g. python3-pil
    python3 scripts/bootstrap.py --name DARPlane --repo https://github.com/wxops-idp/DARPlane --group wxops.cloud --languages go,kcl \
      --tagline "The application plane for Kubernetes" --icon path/to/logo.png --primary "#0f4c81" --accent "#ffb703"
    ```

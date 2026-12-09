@@ -52,6 +52,12 @@ def main():
         docs.add_argument(opt)
     args = p.parse_args()
 
+    # Checked before anything changes: this script runs once, and without Pillow the logo, favicons and social card would stay the template's.
+    try:
+        import PIL  # noqa: F401
+    except ImportError:
+        sys.exit(f"bootstrap: Pillow is missing — install it, then run this again (nothing was changed):\n  {sys.executable} -m pip install pillow")
+
     os.chdir(ROOT)
     with open("crossplane-project.yaml", encoding="utf-8") as fh:
         if "name: myproject" not in fh.read():
